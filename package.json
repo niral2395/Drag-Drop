@@ -31,5 +31,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "react-dev-utils": {
+      "cross-spawn": "^7.1.1"
+    }
   }
 }
